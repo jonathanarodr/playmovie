@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Project checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup gradle build
         uses: ./.github/actions/setup-gradle-build
@@ -35,7 +35,7 @@ jobs:
     continue-on-error: true
     steps:
       - name: Project checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup gradle build
         uses: ./.github/actions/setup-gradle-build
@@ -49,7 +49,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Project checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup gradle build
         uses: ./.github/actions/setup-gradle-build
@@ -63,7 +63,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Project checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup gradle build
         uses: ./.github/actions/setup-gradle-build
@@ -85,7 +85,7 @@ jobs:
         device-config: [ "pixel6api30aospatd" ]
     steps:
       - name: Project checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup gradle build
         uses: ./.github/actions/setup-gradle-build
@@ -112,7 +112,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Project checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup gradle build
         uses: ./.github/actions/setup-gradle-build
